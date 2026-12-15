@@ -60,6 +60,7 @@ Whether you're building your first ADK agent or architecting complex multi-agent
 - [sokart/adk-walkthrough](https://github.com/sokart/adk-walkthrough) - Step-by-step guides for building multi-agent systems with Google's ADK
 - [RubensZimbres/A2A_ADK_MCP](https://github.com/RubensZimbres/A2A_ADK_MCP) - Multi-Agent Systems using Google's ADK + A2A + MCP
 - [kweinmeister/agentic-trading](https://github.com/kweinmeister/agentic-trading) - Sample application demonstrating Google ADK and A2A interoperability for trading
+- [Nikhilbharti284/adk-ifc-guard](https://github.com/Nikhilbharti284/adk-ifc-guard) - Open-source Google ADK plugin for tool permissions and taint tracking, with a runnable offline regression sample for blocked actions, call-ID attribution, and an allowed path.
 
 ### UI & No-Code Solutions
 
